@@ -37,5 +37,5 @@ jobs:
       - name: Build + test
         run: |
           mkdir -p build
-          corral run -- ponyc --path . -o build test/
+          corral run -- ponyc --link-ldcmd=bfd --path . -o build test/
           ./build/test
