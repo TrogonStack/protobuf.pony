@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.2.0](https://github.com/TrogonStack/protobuf.pony/compare/protobuf.pony@v0.1.0...protobuf.pony@v0.2.0) (2026-12-08)
+
+
+### Features
+
+* protobuf-pony runtime library ([bcd9120](https://github.com/TrogonStack/protobuf.pony/commit/bcd9120b92d6cb6e33baf1fe662f27461d4b6192))
+
+
+### Bug Fixes
+
+* **ci:** link with the bfd linker instead of gold ([#6](https://github.com/TrogonStack/protobuf.pony/issues/6)) ([d001c5c](https://github.com/TrogonStack/protobuf.pony/commit/d001c5c007bdc3f93389af0ff3003621f2d5637c))
+* use GH_PAT_RELEASE_PLEASE_ACTION token in release-please workflow ([2c6daac](https://github.com/TrogonStack/protobuf.pony/commit/2c6daace47896f641c9a9307f3c27ee18499bfe3))
+
 ## 0.1.0 - 2026-04-28
 
 ### Features
