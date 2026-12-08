@@ -3,14 +3,18 @@
   "release-type": "simple",
   "changelog-path": "CHANGELOG.md",
   "bump-minor-pre-major": true,
-  "bump-patch-for-minor-pre-major": true,
+  "bump-patch-for-minor-pre-major": false,
   "packages": {
     ".": {
       "package-name": "protobuf.pony",
       "component": "protobuf.pony",
       "include-component-in-tag": true,
       "include-v-in-tag": true,
-      "tag-separator": "@"
+      "tag-separator": "@",
+      "initial-version": "0.0.1"
     }
-  }
+  },
+  "draft": false,
+  "draft-pull-request": false,
+  "prerelease": false
 }
