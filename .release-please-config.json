@@ -6,7 +6,11 @@
   "bump-patch-for-minor-pre-major": true,
   "packages": {
     ".": {
-      "package-name": "protobuf.pony"
+      "package-name": "protobuf.pony",
+      "component": "protobuf.pony",
+      "include-component-in-tag": true,
+      "include-v-in-tag": true,
+      "tag-separator": "@"
     }
   }
 }
